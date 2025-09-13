@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<HBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectbd.controller.MainController">
+   <children>
+      <!-- Sidebar -->
+      <VBox prefHeight="230.0" prefWidth="228.0" style="-fx-background-color: #9c725c ;">
+         <children>
+            <Text style="-fx-font-size: 20px; -fx-fill: white; -fx-padding: 10px;" text="Menu" textAlignment="CENTER" wrappingWidth="227.0546875">
+               <font>
+                  <Font size="21.0" />
+               </font></Text>
+            <Button fx:id="priceAO" onAction="#priceAO" prefHeight="35.0" prefWidth="256.0" style="-fx-background-color: #444; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 0;" text="Price Add-Ons" textFill="#723939">
+               <font>
+                  <Font name="Ebrima" size="12.0" />
+               </font></Button>
+            <Button fx:id="priceBev" onAction="#priceBev" prefHeight="35.0" prefWidth="252.0" style="-fx-background-color: #444; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 0;" text="Price Beverage" />
+            <Button fx:id="memberships" onAction="#memberships" prefHeight="35.0" prefWidth="228.0" style="-fx-background-color: #444; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 0;" text="Memberships" textFill="#8a3e3e" />
+            <Button fx:id="btnCashier" onAction="#cashier" prefHeight="35.0" prefWidth="242.0" style="-fx-background-color: #444; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 0;" text="Cashier" />
+            <Button fx:id="btnPromo" onAction="#promo" prefHeight="35.0" prefWidth="271.0" style="-fx-background-color: #444; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 0;" text="Promo" />
+            <Button fx:id="btnOrder" onAction="#makeOrder" prefHeight="30.0" prefWidth="228.0" style="-fx-background-color: #444; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 0;" text="Make Order" />
+                        <Button fx:id="menuLaporan" onAction="#goToMenuLaporan" prefHeight="35.0" prefWidth="230.0" style="-fx-background-color: #444; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 0;" text="Report Menu" />
+         </children>
+      </VBox>
+
+      <!-- Main Content -->
+      <AnchorPane fx:id="mainContent" prefHeight="237.0" prefWidth="280.0" style="-fx-background-color: #f8f8f8;" stylesheets="@../css/ui.css">
+         <children>
+            <ImageView fitHeight="247.0" fitWidth="415.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+               </image>
+            </ImageView>
+            <ImageView fitHeight="286.0" fitWidth="499.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/bg.jpg" />
+               </image>
+            </ImageView>
+            <Button fx:id="btnLogOut" layoutX="409.0" layoutY="14.0" mnemonicParsing="false" onAction="#logOut" text="Log Out">
+               <font>
+                  <Font name="Georgia Bold" size="13.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</HBox>

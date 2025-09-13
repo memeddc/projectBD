@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="743.0" prefWidth="1108.0" stylesheets="@../css/ui.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectbd.controller.OrdersDetailController">
+   <children>
+      <Text layoutX="64.0" layoutY="73.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ORDER Details">
+         <font>
+            <Font name="Georgia Bold" size="33.0" />
+         </font>
+      </Text>
+      <Text layoutX="64.0" layoutY="385.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Beverage           :" />
+      <Text layoutX="63.0" layoutY="429.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Size                    :" />
+      <ChoiceBox fx:id="choiceBeverage" layoutX="165.0" layoutY="363.0" prefWidth="150.0" />
+      <ChoiceBox fx:id="choiceSize" layoutX="165.0" layoutY="407.0" prefWidth="150.0" />
+      <Text layoutX="63.0" layoutY="470.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Adds on (Opt)    :" />
+      <ChoiceBox fx:id="choiceAddsOn" layoutX="165.0" layoutY="453.0" prefWidth="150.0" />
+      <TableView fx:id="tabel" layoutX="63.0" layoutY="99.0" prefHeight="200.0" prefWidth="980.0">
+         <columns>
+            <TableColumn prefWidth="75.0" text="C1" />
+            <TableColumn prefWidth="75.0" text="C2" />
+         </columns>
+      </TableView>
+      <Button fx:id="btnAdd" layoutX="335.0" layoutY="369.0" mnemonicParsing="false" onAction="#handleAddButtonClicked" prefHeight="49.0" prefWidth="60.0" text="Add" />
+      <Button fx:id="btnDelete" layoutX="335.0" layoutY="430.0" mnemonicParsing="false" onAction="#handleDeleteButtonClicked" prefHeight="49.0" prefWidth="61.0" text="Delete" />
+      <Text layoutX="63.0" layoutY="596.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Jumlah (Qty)     :" />
+      <TextField fx:id="fieldJumlah" layoutX="166.0" layoutY="579.0" prefHeight="25.0" prefWidth="24.0" />
+      <Text layoutX="62.0" layoutY="560.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Notes                :" />
+      <TextField fx:id="fieldNotes" layoutX="166.0" layoutY="542.0" prefHeight="25.0" prefWidth="150.0" />
+      <Text layoutX="735.0" layoutY="429.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Total Price                     :" wrappingWidth="156.4765625" />
+      <TextField fx:id="totalPrice" layoutX="879.0" layoutY="409.0" prefHeight="25.0" prefWidth="89.0" />
+      <Text layoutX="735.0" layoutY="461.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Change                          :" wrappingWidth="156.47656250000023" />
+      <Text layoutX="734.0" layoutY="490.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Points Earned                :" wrappingWidth="143.54101562500006" />
+      <Text layoutX="735.0" layoutY="394.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Pay Amount  :" wrappingWidth="143.541015625" />
+      <TextField fx:id="inputPaymentAmount" layoutX="879.0" layoutY="377.0" prefHeight="25.0" prefWidth="89.0" />
+      <TextField fx:id="uangKembalian" layoutX="879.0" layoutY="441.0" prefHeight="25.0" prefWidth="89.0" />
+      <TextField fx:id="poinField" layoutX="879.0" layoutY="470.0" prefHeight="25.0" prefWidth="28.0" />
+      <Text layoutX="64.0" layoutY="634.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Promo              :" wrappingWidth="143.541015625" />
+      <ComboBox fx:id="promoBox" layoutX="167.0" layoutY="619.0" prefWidth="150.0" />
+      <Text layoutX="64.0" layoutY="511.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Size Adds on     :" />
+      <ComboBox fx:id="boxSizeAddsOn" layoutX="166.0" layoutY="496.0" prefWidth="150.0" />
+      <Button fx:id="btnCalculate" layoutX="879.0" layoutY="505.0" mnemonicParsing="false" onAction="#handleCalculateAndFinalizeOrder" prefHeight="49.0" prefWidth="150.0" text="Calculate" />
+      <Button fx:id="resetButton" layoutX="336.0" layoutY="492.0" mnemonicParsing="false" onAction="#handleResetButton" prefHeight="138.0" prefWidth="60.0" text="RESET" />
+      <Text layoutX="64.0" layoutY="680.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Payment           :" />
+      <ComboBox fx:id="choicePembayaran" layoutX="166.0" layoutY="663.0" prefWidth="150.0" />
+      <AnchorPane layoutX="-30.0" layoutY="-9.0" prefHeight="751.0" prefWidth="61.0" style="-fx-background-color: #D2B48C;" />
+      <Button fx:id="exit" layoutX="983.0" layoutY="36.0" mnemonicParsing="false" onAction="#handleBackButton" prefHeight="49.0" prefWidth="60.0" text="Back" />
+   </children>
+</AnchorPane>

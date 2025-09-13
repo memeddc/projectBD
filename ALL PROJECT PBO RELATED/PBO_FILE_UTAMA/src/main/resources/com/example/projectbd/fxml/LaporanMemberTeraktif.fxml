@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@../css/ui.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectbd.controller.LaporanMemberTeraktifController">
+    <children>
+        <TableView fx:id="tblData" layoutX="71.0" layoutY="70.0" prefHeight="257.0" prefWidth="485.0">
+            <columns>
+                <TableColumn prefWidth="120.0" text="C1" />
+                <TableColumn prefWidth="75.0" text="C2" />
+            </columns>
+        </TableView>
+        <Button fx:id="btnBack" layoutX="443.0" layoutY="35.0" mnemonicParsing="false" onAction="#back" text="Back" />
+      <Text layoutX="71.0" layoutY="57.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Most Active Members">
+         <font>
+            <Font name="Georgia" size="25.0" />
+         </font>
+      </Text>
+      <Button fx:id="btnExport" layoutX="496.0" layoutY="35.0" mnemonicParsing="false" onAction="#export" text="Export" />
+      <AnchorPane layoutX="-30.0" prefHeight="404.0" prefWidth="61.0" style="-fx-background-color: #D2B48C;" />
+      <DatePicker fx:id="dpStart" layoutX="71.0" layoutY="346.0" promptText="Start Date" />
+      <DatePicker fx:id="dpEnd" layoutX="260.0" layoutY="346.0" promptText="End Date" />
+      <Button layoutX="452.0" layoutY="346.0" mnemonicParsing="false" onAction="#choose" text="Choose Period" />
+    </children>
+</AnchorPane>

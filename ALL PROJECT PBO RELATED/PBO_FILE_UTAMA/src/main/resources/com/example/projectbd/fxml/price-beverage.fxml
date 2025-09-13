@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../css/ui.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectbd.controller.DataPriceBeverageController">
+   <children>
+      <Text layoutX="55.0" layoutY="80.0" stroke="#050505" strokeType="OUTSIDE" strokeWidth="0.0" text="Price-Beverage">
+         <font>
+            <Font name="Georgia" size="26.0" />
+         </font>
+      </Text>
+      <TableView fx:id="tableBeverage" layoutX="55.0" layoutY="92.0" prefHeight="200.0" prefWidth="474.0">
+         <columns>
+            <TableColumn prefWidth="75.0" text="C1" />
+            <TableColumn prefWidth="75.0" text="C2" />
+         </columns>
+      </TableView>
+      <Button fx:id="btnAdd" layoutX="368.0" layoutY="302.0" mnemonicParsing="false" onAction="#add" text="Add" />
+      <Button fx:id="btnEdit" layoutX="418.0" layoutY="302.0" mnemonicParsing="false" onAction="#edit" text="Edit" />
+      <Button fx:id="btnDelete" layoutX="466.0" layoutY="302.0" mnemonicParsing="false" onAction="#deleteData" text="Delete" />
+      <Button fx:id="btnBack" layoutX="474.0" layoutY="58.0" mnemonicParsing="false" onAction="#back" text="Back" />
+      <Button fx:id="btnDataBeverage" layoutX="363.0" layoutY="58.0" mnemonicParsing="false" onAction="#goBeverage" text="Data Beverage" />
+      <AnchorPane layoutX="-30.0" prefHeight="400.0" prefWidth="61.0" style="-fx-background-color: #D2B48C;" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="formAddOns" prefHeight="270.0" prefWidth="352.0" stylesheets="@../css/ui.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectbd.controller.FormAddOnsController">
+    <children>
+        <TextField fx:id="txtName" layoutX="149.0" layoutY="118.0" prefHeight="25.0" prefWidth="196.0" />
+        <Label layoutX="34.0" layoutY="125.0" text="Add-Ons Name :">
+         <font>
+            <Font name="Georgia" size="14.0" />
+         </font></Label>
+        <Button fx:id="btnCancel" layoutX="186.0" layoutY="174.0" mnemonicParsing="false" onAction="#cancelAddOns" text="Cancel" />
+        <Button fx:id="btnSave" layoutX="257.0" layoutY="174.0" mnemonicParsing="false" onAction="#saveAddOns" text="Save" />
+    </children>
+</AnchorPane>

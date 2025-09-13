@@ -1,0 +1,99 @@
+/* filemenu.css */
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+.formAddAO {
+    -fx-padding: 20;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 0);
+}
+
+.header-title {
+    -fx-font-size: 40px;
+    -fx-font-family: 'Arial';
+    -fx-text-fill: #333;
+    -fx-font-weight: bold;
+}
+
+.form-label {
+    -fx-font-size: 14px;
+    -fx-font-family: 'Arial';
+    -fx-text-fill: #333;
+}
+
+.text-field {
+    -fx-pref-width: 150px;
+    -fx-padding: 5px;
+    -fx-background-color: #f8f8f8;
+    -fx-border-color: #ddd;
+    -fx-border-radius: 5;
+}
+
+.combo-box, .choice-box {
+    -fx-pref-width: 150px;
+    -fx-padding: 5px;
+    -fx-background-color: #f8f8f8;
+    -fx-border-color: #ddd;
+    -fx-border-radius: 5;
+}
+
+.combo-box:hover, .choice-box:hover {
+    -fx-background-color: #e8e8e8;
+}
+
+.combo-box:focused, .choice-box:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #D2B48C;
+}
+
+.button-container {
+    -fx-alignment: center;
+    -fx-padding: 20px;
+}
+
+.button {
+    -fx-padding: 5px 10px;
+    -fx-background-color: linear-gradient(#D2B48C, #C19A6B);
+    -fx-text-fill: #fff;
+    -fx-background-radius: 5;
+    -fx-cursor: pointer;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.75), 4, 0, 0, 1);
+    -fx-border-color: #D2B48C;
+    -fx-border-width: 1;
+    -fx-font-weight: bold;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(#C19A6B, #D2B48C);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.75), 6, 0, 0, 1);
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(#C19A6B, #D2B48C);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.75), 2, 0, 0, 1);
+    -fx-translate-y: 2px; /* Simulate button press by moving it slightly down */
+}
+
+.cancel-button {
+    -fx-background-color: linear-gradient(#CD853F, #F4A460);
+    -fx-border-color: #CD853F;
+}
+
+.cancel-button:hover {
+    -fx-background-color: linear-gradient(#F4A460, #CD853F);
+}
+
+.save-button {
+    -fx-background-color: linear-gradient(#D2B48C, #C19A6B);
+    -fx-border-color: #D2B48C;
+}
+
+.save-button:hover {
+    -fx-background-color: linear-gradient(#C19A6B, #D2B48C);
+}
